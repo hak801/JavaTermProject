@@ -1,0 +1,3 @@
+db.url=jdbc:oracle:thin:@localhost:1522:XE
+db.user=c##usedmarket
+db.password=1234

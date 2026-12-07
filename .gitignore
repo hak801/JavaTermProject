@@ -1,0 +1,12 @@
+.idea/
+*.iml
+out/
+
+*.class
+*.jar
+!lib/*.jar
+
+db.properties
+
+.DS_Store
+Thumbs.db

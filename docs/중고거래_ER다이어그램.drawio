@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="chen_erd" name="E-R 다이어그램 (피터 첸)">
+    <mxGraphModel dx="1800" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="1180" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="중고거래 플랫폼 E-R Diagram (Chen 표기법)" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="480" height="36" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="legend_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f9fa;strokeColor=#b0bec5;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="20" width="290" height="155" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend_title" value="범례 (Legend)" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=1;fontColor=#37474f;" vertex="1" parent="1">
+          <mxGeometry x="1405" y="26" width="120" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_e" value="개체" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="56" width="56" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_e_t" value="Entity (개체)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1478" y="56" width="180" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_r" value="관계" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1414" y="86" width="48" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_r_t" value="Relationship (1:1, 1:N, M:N)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1478" y="89" width="190" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_a" value="기본키" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;fontStyle=5;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="124" width="56" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="leg_a_t" value="속성 (밑줄: 기본키 PK)" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1478" y="124" width="180" height="24" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="E_MEMBER" value="회원" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="520" y="560" width="110" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="E_PRODUCT" value="상품" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="560" width="110" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="E_CATEGORY" value="카테고리" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="955" width="110" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="E_CHATROOM" value="채팅방" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="865" y="900" width="110" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="E_MESSAGE" value="메시지" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="465" y="955" width="110" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="E_TRADE" value="거래" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="220" width="110" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="E_REVIEW" value="매너평가" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="520" y="220" width="110" height="52" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="R_REG" value="등록" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="865" y="480" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_WISH" value="찜" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="865" y="600" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_BELONG" value="소속" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="760" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_OPEN" value="개설" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="650" y="745" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_INQUIRE" value="문의" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="745" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_CONTAIN" value="포함" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="665" y="925" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_SEND" value="전송" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="455" y="755" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_BUY" value="구매" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="790" y="355" width="100" height="56" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_TARGET" value="거래대상" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="1125" y="385" width="110" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_TR_REV" value="거래평가" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="785" y="217" width="110" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_WRITE_REV" value="평가작성" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="415" y="385" width="110" height="58" as="geometry"/>
+        </mxCell>
+        <mxCell id="R_RECV_REV" value="평가대상" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=1.6;fontSize=12;fontStyle=1;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="610" y="385" width="110" height="58" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e_reg_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_REG"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_reg_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_REG" target="E_PRODUCT"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_wish_1" value="M" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_WISH"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_wish_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_WISH" target="E_PRODUCT"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_bel_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_CATEGORY" target="R_BELONG"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_bel_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_BELONG" target="E_PRODUCT"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_open_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_OPEN"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_open_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_OPEN" target="E_CHATROOM"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_inq_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_PRODUCT" target="R_INQUIRE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_inq_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_INQUIRE" target="E_CHATROOM"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_con_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_CHATROOM" target="R_CONTAIN"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_con_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_CONTAIN" target="E_MESSAGE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_snd_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_SEND"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_snd_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_SEND" target="E_MESSAGE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_buy_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_BUY"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_buy_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_BUY" target="E_TRADE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_tgt_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_PRODUCT" target="R_TARGET"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_tgt_2" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_TARGET" target="E_TRADE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_trv_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_TRADE" target="R_TR_REV"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_trv_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_TR_REV" target="E_REVIEW"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_wrv_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_WRITE_REV"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_wrv_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_WRITE_REV" target="E_REVIEW"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="e_rrv_1" value="1" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="E_MEMBER" target="R_RECV_REV"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e_rrv_2" value="N" style="endArrow=none;html=1;rounded=0;strokeColor=#444444;strokeWidth=1.4;fontSize=13;fontStyle=1;labelBackgroundColor=#ffffff;fontColor=#b80000;" edge="1" parent="1" source="R_RECV_REV" target="E_REVIEW"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_M_ID" value="회원아이디" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="260" y="365" width="100" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_PW" value="비밀번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="210" y="425" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_NAME" value="이름" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="175" y="485" width="92" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_NICK" value="닉네임" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="160" y="545" width="92" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_PHONE" value="전화번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="160" y="605" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_REGION" value="지역" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="175" y="665" width="92" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_SCORE" value="매너점수" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="210" y="725" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_M_DATE" value="가입일자" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="260" y="785" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="ea_M_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_PW" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_PW"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_NAME" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_NAME"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_NICK" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_NICK"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_PHONE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_PHONE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_REGION" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_REGION"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_SCORE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_SCORE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_M_DATE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MEMBER" target="A_M_DATE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_P_ID" value="상품번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1440" y="415" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_P_NAME" value="상품명" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1485" y="475" width="92" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_P_PRICE" value="가격" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1510" y="535" width="90" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_P_DESC" value="상품설명" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1510" y="595" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_P_STATUS" value="판매상태" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1485" y="655" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="A_P_DATE" value="등록일자" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1440" y="715" width="96" height="34" as="geometry"/></mxCell>
+        <mxCell id="ea_P_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_PRODUCT" target="A_P_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_P_NAME" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_PRODUCT" target="A_P_NAME"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_P_PRICE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_PRODUCT" target="A_P_PRICE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_P_DESC" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_PRODUCT" target="A_P_DESC"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_P_STATUS" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_PRODUCT" target="A_P_STATUS"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_P_DATE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_PRODUCT" target="A_P_DATE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_W_DATE" value="찜일자" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="870" y="700" width="90" height="34" as="geometry"/></mxCell>
+        <mxCell id="ea_W_DATE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="R_WISH" target="A_W_DATE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_C_ID" value="카테고리번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="1405" y="930" width="112" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_C_NAME" value="카테고리명" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1405" y="995" width="106" height="36" as="geometry"/></mxCell>
+        <mxCell id="ea_C_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_CATEGORY" target="A_C_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_C_NAME" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_CATEGORY" target="A_C_NAME"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_CH_ID" value="채팅방번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="805" y="1025" width="104" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_CH_DATE" value="개설일자" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="940" y="1025" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="ea_CH_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_CHATROOM" target="A_CH_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_CH_DATE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_CHATROOM" target="A_CH_DATE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_MSG_ID" value="메시지번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="325" y="1070" width="104" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_MSG_TXT" value="메시지내용" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="468" y="1095" width="104" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_MSG_TIME" value="전송일시" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="610" y="1070" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="ea_MSG_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MESSAGE" target="A_MSG_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_MSG_TXT" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MESSAGE" target="A_MSG_TXT"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_MSG_TIME" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_MESSAGE" target="A_MSG_TIME"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_T_ID" value="거래번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="935" y="105" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_T_PRICE" value="거래금액" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1057" y="85" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_T_DATE" value="거래일자" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="1180" y="105" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="ea_T_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_TRADE" target="A_T_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_T_PRICE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_TRADE" target="A_T_PRICE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_T_DATE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_TRADE" target="A_T_DATE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="A_R_ID" value="평가번호" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#333333;strokeWidth=1.5;fontSize=11;fontStyle=5;fontColor=#000000;" vertex="1" parent="1"><mxGeometry x="345" y="110" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_R_SCORE" value="점수" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="465" y="85" width="90" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_R_CONTENT" value="평가내용" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="580" y="85" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="A_R_DATE" value="작성일자" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.2;fontSize=11;fontColor=#222222;" vertex="1" parent="1"><mxGeometry x="700" y="110" width="96" height="36" as="geometry"/></mxCell>
+        <mxCell id="ea_R_ID" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_REVIEW" target="A_R_ID"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_R_SCORE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_REVIEW" target="A_R_SCORE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_R_CONTENT" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_REVIEW" target="A_R_CONTENT"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ea_R_DATE" style="endArrow=none;html=1;rounded=0;strokeColor=#888888;strokeWidth=1;" edge="1" parent="1" source="E_REVIEW" target="A_R_DATE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="note" value="※ 제약사항: 상품 1개당 거래는 1회(1:1) / 거래 1건당 매너평가는 구매자·판매자 각 1회씩 작성 가능" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#455a64;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1135" width="760" height="28" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="ie_erd" name="ERD (까마귀발 표기법)">
+    <mxGraphModel dx="1520" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="1040" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="ie_title" value="중고거래 플랫폼 논리 ERD (Crow's Foot / IE 표기법)" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="560" height="34" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="T_MEMBER" value="회원 (MEMBER)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="80" y="340" width="240" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_MEMBER_c0" value="[PK] 회원아이디" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_MEMBER"><mxGeometry y="32" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c1" value="      비밀번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="58" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c2" value="      이름" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="84" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c3" value="      닉네임" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="110" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c4" value="      전화번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="136" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c5" value="      지역" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="162" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c6" value="      매너점수" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="188" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MEMBER_c7" value="      가입일자" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MEMBER"><mxGeometry y="214" width="240" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_REVIEW" value="매너평가 (MANNER_REVIEW)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="440" y="110" width="260" height="214" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_REVIEW_c0" value="[PK] 평가번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_REVIEW"><mxGeometry y="32" width="260" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_REVIEW_c1" value="[FK, UQ] 거래번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_REVIEW"><mxGeometry y="58" width="260" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_REVIEW_c2" value="[FK, UQ] 작성자아이디" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_REVIEW"><mxGeometry y="84" width="260" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_REVIEW_c3" value="[FK] 평가대상자아이디" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_REVIEW"><mxGeometry y="110" width="260" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_REVIEW_c4" value="      점수" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_REVIEW"><mxGeometry y="136" width="260" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_REVIEW_c5" value="      평가내용" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_REVIEW"><mxGeometry y="162" width="260" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_REVIEW_c6" value="      작성일자" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_REVIEW"><mxGeometry y="188" width="260" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_TRADE" value="거래 (TRADE)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="860" y="110" width="240" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_TRADE_c0" value="[PK] 거래번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_TRADE"><mxGeometry y="32" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_TRADE_c1" value="[FK] 구매자아이디" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_TRADE"><mxGeometry y="58" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_TRADE_c2" value="[FK, UQ] 상품번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_TRADE"><mxGeometry y="84" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_TRADE_c3" value="      거래금액" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_TRADE"><mxGeometry y="110" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_TRADE_c4" value="      거래일자" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_TRADE"><mxGeometry y="136" width="240" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_PRODUCT" value="상품 (PRODUCT)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="860" y="360" width="240" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_PRODUCT_c0" value="[PK] 상품번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_PRODUCT"><mxGeometry y="32" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c1" value="[FK] 판매자아이디" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="58" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c2" value="[FK] 카테고리번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="84" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c3" value="      상품명" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="110" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c4" value="      가격" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="136" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c5" value="      상품설명" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="162" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c6" value="      판매상태" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="188" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_PRODUCT_c7" value="      등록일자" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_PRODUCT"><mxGeometry y="214" width="240" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_CATEGORY" value="카테고리 (CATEGORY)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="425" width="220" height="84" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_CATEGORY_c0" value="[PK] 카테고리번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_CATEGORY"><mxGeometry y="32" width="220" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_CATEGORY_c1" value="      카테고리명" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_CATEGORY"><mxGeometry y="58" width="220" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_WISH" value="찜 (WISH)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontColor=#5d4037;" vertex="1" parent="1">
+          <mxGeometry x="460" y="455" width="220" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_WISH_c0" value="[PK, FK] 상품번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_WISH"><mxGeometry y="32" width="220" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_WISH_c1" value="[PK, FK] 회원아이디" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_WISH"><mxGeometry y="58" width="220" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_WISH_c2" value="      찜일자" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_WISH"><mxGeometry y="84" width="220" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_CHATROOM" value="채팅방 (CHAT_ROOM)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="860" y="720" width="240" height="136" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_CHATROOM_c0" value="[PK] 채팅방번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_CHATROOM"><mxGeometry y="32" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_CHATROOM_c1" value="[FK] 구매희망자아이디" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_CHATROOM"><mxGeometry y="58" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_CHATROOM_c2" value="[FK] 상품번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_CHATROOM"><mxGeometry y="84" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_CHATROOM_c3" value="      개설일자" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_CHATROOM"><mxGeometry y="110" width="240" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="T_MESSAGE" value="메시지 (MESSAGE)" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=32;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontColor=#1a237e;" vertex="1" parent="1">
+          <mxGeometry x="440" y="720" width="240" height="162" as="geometry"/>
+        </mxCell>
+        <mxCell id="T_MESSAGE_c0" value="[PK] 메시지번호" style="text;strokeColor=none;fillColor=#f5f5f5;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;fontStyle=1;" vertex="1" parent="T_MESSAGE"><mxGeometry y="32" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MESSAGE_c1" value="[FK] 채팅방번호" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MESSAGE"><mxGeometry y="58" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MESSAGE_c2" value="[FK] 발신자아이디" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MESSAGE"><mxGeometry y="84" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MESSAGE_c3" value="      메시지내용" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MESSAGE"><mxGeometry y="110" width="240" height="26" as="geometry"/></mxCell>
+        <mxCell id="T_MESSAGE_c4" value="      전송일시" style="text;strokeColor=none;fillColor=#ffffff;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=11;" vertex="1" parent="T_MESSAGE"><mxGeometry y="136" width="240" height="26" as="geometry"/></mxCell>
+
+        <mxCell id="cf_reg" value="등록(판매)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.18;exitDx=0;exitDy=0;entryX=0;entryY=0.1;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_PRODUCT"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_cat" value="소속" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.45;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_CATEGORY" target="T_PRODUCT"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_wm" value="찜" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_WISH"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_wp" value="찜대상" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.62;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_PRODUCT" target="T_WISH"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_tr_p" value="거래대상(1:1)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToOne;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_PRODUCT" target="T_TRADE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_tr_m" value="구매" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.35;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_TRADE">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="164" y="72"/>
+              <mxPoint x="980" y="72"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_rv_t" value="거래평가" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.38;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_TRADE" target="T_REVIEW"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_rv_w" value="작성자" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.65;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_REVIEW"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_rv_r" value="평가대상" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.88;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.72;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_REVIEW"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_ch_p" value="문의" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_PRODUCT" target="T_CHATROOM"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_ch_m" value="개설" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_CHATROOM">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="164" y="930"/>
+              <mxPoint x="980" y="930"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cf_ms_c" value="포함" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.42;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_CHATROOM" target="T_MESSAGE"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cf_ms_m" value="전송" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;strokeColor=#455a64;strokeWidth=1.4;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="T_MEMBER" target="T_MESSAGE"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="ie_note" value="※ 대체키(UNIQUE): 거래(상품번호), 매너평가(거래번호, 작성자아이디)" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#455a64;" vertex="1" parent="1">
+          <mxGeometry x="40" y="975" width="560" height="26" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
